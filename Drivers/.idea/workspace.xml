@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="b77d3488-2f72-469d-8ad2-2e4bb6840786" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/CMakeLists_template.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/CMakeLists_template.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/UserFiles/Application/Chassis_task/Chassis_task.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/UserFiles/Application/Chassis_task/Chassis_task.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/UserFiles/Application/Chassis_task/Chassis_task.h" beforeDir="false" afterPath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/UserFiles/Application/Chassis_task/Chassis_task.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/UserFiles/Module/communicate_in_boards/communicate_in_boards.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../PHOENIX_2026_Infantry_pingtou_down/UserFiles/Module/communicate_in_boards/communicate_in_boards.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Core/Src/tim.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Core/Src/tim.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Device/ST/STM32F4xx/LICENSE.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cachel1_armv7.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cachel1_armv7.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cmsis_armcc.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cmsis_armcc.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cmsis_armclang.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cmsis_armclang.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cmsis_armclang_ltm.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cmsis_armclang_ltm.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cmsis_compiler.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cmsis_compiler.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cmsis_gcc.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cmsis_gcc.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cmsis_iccarm.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cmsis_iccarm.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/cmsis_version.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/cmsis_version.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_armv81mml.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_armv81mml.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_armv8mbl.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_armv8mbl.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_armv8mml.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_armv8mml.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm0.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm0.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm0plus.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm0plus.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm1.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm1.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm23.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm23.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm3.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm3.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm33.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm33.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm35p.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm35p.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm4.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm4.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm55.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm55.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm7.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm7.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_cm85.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_cm85.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_sc000.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_sc000.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_sc300.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_sc300.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/core_starmc1.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/core_starmc1.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/mpu_armv7.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/mpu_armv7.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/mpu_armv8.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/mpu_armv8.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/pac_armv81.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/pac_armv81.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/pmu_armv8.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/pmu_armv8.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/Include/tz_context.h" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/Include/tz_context.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMSIS/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMSIS/LICENSE.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_can.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_can.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd_ex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd_ex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_cortex.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_cortex.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dma.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dma.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_exti.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_exti.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_pwr.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_pwr.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rcc.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rcc.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_spi.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_spi.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_system.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_system.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_utils.h" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_utils.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/LICENSE.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pcd_ex.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.c" beforeDir="false" afterPath="$PROJECT_DIR$/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_usb.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc/usbd_cdc.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc/usbd_cdc.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ctlreq.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ctlreq.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_def.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_def.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../Middlewares/ST/STM32_USB_Device_Library/LICENSE.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PHOENIX_2026_Infantry_pingtou_up.ioc" beforeDir="false" afterPath="$PROJECT_DIR$/../PHOENIX_2026_Infantry_pingtou_up.ioc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Algorithm/gimbal_fun/gimbal_fun.c" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Algorithm/gimbal_fun/gimbal_fun.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Algorithm/gimbal_fun/gimbal_fun.h" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Algorithm/gimbal_fun/gimbal_fun.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Algorithm/shoot_fun/shoot_fun.c" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Algorithm/shoot_fun/shoot_fun.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Algorithm/shoot_fun/shoot_fun.h" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Algorithm/shoot_fun/shoot_fun.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Application/Gimbal_task/gimbal_task.c" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Application/Gimbal_task/gimbal_task.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Application/robot_app_task/robot_app_task.c" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Application/robot_app_task/robot_app_task.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Application/shoot_task/shoot_task.c" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Application/shoot_task/shoot_task.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/Module/communicate_in_boards/communicate_in_boards.c" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/Module/communicate_in_boards/communicate_in_boards.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/robot_config.h" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/robot_config.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../UserFiles/temp_informality_InsTask/IMU_Task.c" beforeDir="false" afterPath="$PROJECT_DIR$/../UserFiles/temp_informality_InsTask/IMU_Task.c" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="35bGNi1qU3138ilfotiiN34VQbL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "CMakeSettings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="b77d3488-2f72-469d-8ad2-2e4bb6840786" name="更改" comment="" />
+      <created>1763371320357</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763371320357</updated>
+      <workItem from="1763371322421" duration="4000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

@@ -1,0 +1,6 @@
+[submodule "PHOENIX_2026_Infantry_pingtou_up/phoenix_embedded_base_code"]
+	path = PHOENIX_2026_Infantry_pingtou_up/phoenix_embedded_base_code
+	url = git@github.com:HDU-PHOENIX/phoenix_embedded_base_code.git
+[submodule "PHOENIX_2026_Infantry_pingtou_down/phoenix_embedded_base_code"]
+	path = PHOENIX_2026_Infantry_pingtou_down/phoenix_embedded_base_code
+	url = git@github.com:HDU-PHOENIX/phoenix_embedded_base_code.git

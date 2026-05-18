@@ -1,0 +1,51 @@
+
+
+GraphedExpression="(Quater).pitch", Color=#e56a6f, Show=0
+GraphedExpression="pitch_tar", Color=#35792b, Show=0
+GraphedExpression="yaw_tar", Color=#769dda
+GraphedExpression="(Quater).yaw", Color=#b14f0d
+GraphedExpression="((Gimbal)->yaw_motor)->velocity_pid", DisplayFormat=DISPLAY_FORMAT_HEX, Color=#b3c38e, Show=0
+GraphedExpression="(((Gimbal)->yaw_motor)->velocity_pid)->i_out", Color=#ab7b05, Show=0
+OpenDocument="main.c", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/Core/Src/main.c", Line=67
+OpenDocument="tasks.c", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/Middlewares/Third_Party/FreeRTOS/Source/tasks.c", Line=3425
+OpenDocument="cmsis_os.h", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.h", Line=31
+OpenDocument="gimbal_fun.c", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/UserFiles/Algorithm/gimbal_fun/gimbal_fun.c", Line=62
+OpenDocument="gimbal_fun.h", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/UserFiles/Algorithm/gimbal_fun/gimbal_fun.h", Line=20
+OpenDocument="stm32f4xx_hal_can.c", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c", Line=342
+OpenDocument="startup_stm32f407ighx.s", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/Core/Startup/startup_stm32f407ighx.s", Line=54
+OpenDocument="arm_math.h", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/Middlewares/ST/ARM/DSP/Inc/arm_math.h", Line=22
+OpenDocument="gimbal_task.c", FilePath="C:/Users/supernova/Desktop/infantary/PHOENIX_2026_Infantry_pingtou_up/UserFiles/Application/Gimbal_task/gimbal_task.c", Line=0
+OpenToolbar="Debug", Floating=0, x=0, y=0
+OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=1, w=397, h=324, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Watched Data 1", DockArea=LEFT, x=0, y=0, w=1202, h=552, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Terminal", DockArea=RIGHT, x=0, y=0, w=397, h=227, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Data Sampling", DockArea=BOTTOM, x=1, y=0, w=964, h=850, TabPos=1, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
+OpenWindow="Timeline", DockArea=BOTTOM, x=0, y=0, w=1595, h=869, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=1, DataPaneShown=1, PowerPaneShown=0, CodePaneShown=0, PinCursor="Cursor Movable", TimePerDiv="200 ms / Div", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="1003;0", DataGraphShowNamesAtCursor=0, PowerGraphDrawAsPoints=0, PowerGraphLegendShown=0, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="1185;0", CodeGraphLegendShown=0, CodeGraphLegendPosition="1387;0"
+OpenWindow="Watched Data 2", DockArea=BOTTOM, x=1, y=0, w=964, h=850, TabPos=0, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" (Quater).pitch";" pitch_tar";" yaw_tar";" (Quater).yaw";" ((Gimbal)->yaw_motor)->velocity_pid";" (((Gimbal)->yaw_motor)->velocity_pid)->i_out"], ColWidths=[100;100;100;100;100;100;100;100]
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="DESCENDING", VisibleCols=["Type";"Value";"Min";"Max";"Average";"# Changes";"Expression";"Min. Change";"Max. Change"], ColWidths=[224;154;134;124;164;110;182;144;134]
+TableHeader="Watched Data 2", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Access"], ColWidths=[370;570;100]
+TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Refresh";"Type";"Value";"Access"], ColWidths=[219;100;284;599;100]
+TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
+TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[200;100;100;366]
+WatchedExpression="Gimbal", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="Quater", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="state", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="yaw_tar", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="shoot", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="type", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="state__", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="flag", Window=Watched Data 1
+WatchedExpression="feed", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="pitch_tar", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="Vtm", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="Ccb_up", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="(Gimbal)->yaw_motor", RefreshRate=5, Window=Watched Data 2
+WatchedExpression="(((Gimbal)->yaw_motor)->message).position", Window=Watched Data 2
+WatchedExpression="(((Gimbal)->yaw_motor)->message).position", Window=Watched Data 2
+WatchedExpression="(shoot)->Final_position_target", Window=Watched Data 2
+WatchedExpression="((shoot)->shoot_supply)->target_position", Window=Watched Data 2
+WatchedExpression="((shoot)->shoot_supply)->target_position", Window=Watched Data 2
+WatchedExpression="(((Gimbal)->yaw_motor)->velocity_pid)->i_out", Window=Watched Data 2
